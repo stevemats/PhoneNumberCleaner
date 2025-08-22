@@ -1,0 +1,11 @@
+# Ignore output files
+Cleaned-*.csv
+Cleaned-*.txt
+
+# Ignore logs/temp files
+*.log
+*.tmp
+
+# OS-specific
+.DS_Store
+Thumbs.db

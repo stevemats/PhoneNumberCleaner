@@ -1,4 +1,4 @@
-# Phone Number Cleaner (PowerShell)
+# Phone Number Cleaner
 
 A lightweight PowerShell script to clean and format phone numbers from CSV or TXT files into a consistent US-style format:
 
@@ -18,27 +18,27 @@ This is especially useful for cleaning messy exports from CRMs, spreadsheets, or
 - Cleans and formats phone numbers into (XXX) XXX-XXXX
 - Handles extra characters, spaces, and symbols
 - Works with both:
-    - CSVs with a Phone column
-    - TXT files (one number per line)
+  - CSVs with a Phone column
+  - TXT files (one number per line)
 - Flexible output:
-    - Provide a file path → saves to that file
-    - Provide a folder path → script generates cleaned_<inputname>.<ext>
+  - Provide a file path → saves to that file
+  - Provide a folder path → script generates cleaned\_<inputname>.<ext>
 
 ## Installation
+
 Clone or download this repository:
 
 ```ps1
 git clone https://github.com/stevemats/PhoneNumberCleaner.git
-cd PhoneNumberCleaner
 ```
 
 ```ps1
 cd PhoneNumberCleaner
 ```
 
-___
+---
 
-___
+---
 
 ## ⚡ Usage
 
@@ -80,7 +80,7 @@ C:\OutputFolder\cleaned_numbers.txt
 .\cleaned_numbers.txt
 ```
 
-___
+---
 
 ## 📖 Help
 
@@ -134,18 +134,17 @@ Example (Cleaned CSV)
 "Charlie","(123) 456-7890","charlie@email.com"
 ```
 
-___
+---
 
-___
-
+---
 
 ## ⚠️ Notes
 
 - Only 10-digit numbers are reformatted (create an issue for an improvement)
 - Invalid or non-10-digit numbers are left as-is
-- Script requires PowerShell 5.1+ 
+- Script requires PowerShell 5.1+
 
 ## 🤝 Contributing
 
 - Pull requests are welcome!
-- If you have ideas (e.g., support for international formats), feel free to open an issue
+- If you have ideas on how to improve the script, or pick up a to do from the list provided at [TODO.md](TODO.md), feel free to open an issue of it.
